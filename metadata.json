@@ -1,0 +1,6 @@
+{
+  "name": "India Store Sales Analytics Dashboard",
+  "description": "Executive Business Intelligence dashboard for India retail store sales, tracking sales, profit, regional performance, category breakdown, and growth metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
